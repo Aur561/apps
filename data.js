@@ -255,6 +255,7 @@ window.PORTFOLIO = {
       },
       images: [
         { file: "50-vehicules-plan-entretien.webp", kind: "wide", alt: { fr: "Plan d'entretien personnalisé", en: "Personalized maintenance plan" } },
+        { file: "52-vehicules-mobile-accueil.webp", kind: "phone", alt: { fr: "Accueil d'un véhicule sur mobile", en: "Vehicle home screen on mobile" } },
         { file: "51-vehicules-mobile-carnet.webp", kind: "phone", alt: { fr: "Carnet d'entretien sur mobile", en: "Maintenance log on mobile" } }
       ]
     },
