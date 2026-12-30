@@ -26,7 +26,7 @@ window.PORTFOLIO = {
   ui: {
     fr: {
       pageTitle: "Aurélien Leclercq — Applications Produit",
-      metaDescription: "Exemples d'applications conçues par Aurélien Leclercq avec l'appui de l'IA : patrimoine, budget, cave, véhicules, santé, sport.",
+      metaDescription: "Exemples d'applications conçues par Aurélien Leclercq avec l'appui de l'IA : patrimoine, budget, cave, véhicules, santé, généalogie, sport.",
       brandAria: "Accueil",
       navAria: "Sections",
       navMethod: "Méthode",
@@ -65,7 +65,7 @@ window.PORTFOLIO = {
     },
     en: {
       pageTitle: "Aurélien Leclercq — Product Applications",
-      metaDescription: "Examples of applications designed by Aurélien Leclercq using AI: financial assets, budget, wine cellar, vehicles, health, sports.",
+      metaDescription: "Examples of applications designed by Aurélien Leclercq using AI: financial assets, budget, wine cellar, vehicles, health, genealogy, sports.",
       brandAria: "Home",
       navAria: "Sections",
       navMethod: "Method",
@@ -142,7 +142,7 @@ window.PORTFOLIO = {
       images: [
         { file: "10-patrimoine-synthese.webp", kind: "wide", alt: { fr: "Synthèse du patrimoine", en: "Net worth overview" } },
         { file: "11-patrimoine-actifs.webp", kind: "wide", alt: { fr: "Détail des actifs financiers", en: "Financial assets breakdown" } },
-        { file: "12-patrimoine-mobile-actifs.webp", kind: "phone", alt: { fr: "Actifs financiers sur mobile", en: "Financial assets on mobile" } }
+        { file: "12-patrimoine-mobile-analyse.webp", kind: "phone", alt: { fr: "Analyse du portefeuille sur mobile", en: "Portfolio analysis on mobile" } }
       ]
     },
     {
@@ -315,6 +315,36 @@ window.PORTFOLIO = {
         { file: "95-cartes-mobile-liste.webp", kind: "phone", alt: { fr: "Liste des cartes sur mobile", en: "Card list on mobile" } },
         { file: "96-cartes-mobile-carte.webp", kind: "phone", alt: { fr: "Carte avec son code-barres sur mobile", en: "Card with its barcode on mobile" } },
         { file: "97-cartes-mobile-synchro.webp", kind: "phone", alt: { fr: "Synchronisation hors connexion sur mobile", en: "Offline sync on mobile" } }
+      ]
+    },
+    {
+      id: "genealogie",
+      category: "maison",
+      accent: "#5f6b2d",
+      name: { fr: "Arbre généalogique", en: "Family Tree" },
+      description: { fr: "L'arbre de la famille, consultable et complété au fil du temps", en: "The family tree, browsable and completed over time" },
+      problem: {
+        fr: "Numériser un arbre généalogique déjà réalisé sur papier, puis le compléter grâce à l'IA.",
+        en: "Digitizing a family tree already drawn on paper, then completing it with the help of AI."
+      },
+      skills: {
+        fr: [
+          "Transformer avec l'IA un arbre papier photographié en données structurées, en signalant les lectures à vérifier",
+          "Rendre plusieurs générations lisibles : arbre navigable, fiches détaillées, recherche et carte des lieux",
+          "Faciliter la saisie de nouveaux proches et l'échange avec d'autres outils (GEDCOM, PDF)",
+          "Compléter l'arbre grâce à l'IA"
+        ],
+        en: [
+          "Used AI to turn a photographed paper tree into structured data, flagging uncertain readings for review",
+          "Made several generations readable: navigable tree, detailed profiles, search and a map of places",
+          "Made it easy to add relatives and exchange data with other tools (GEDCOM, PDF)",
+          "Completed the tree with the help of AI"
+        ]
+      },
+      images: [
+        { file: "85-genealogie-arbre.webp", kind: "wide", alt: { fr: "Arbre de la famille sur quatre générations", en: "Family tree across four generations" } },
+        { file: "86-genealogie-mobile-arbre.webp", kind: "phone", alt: { fr: "Arbre sur mobile", en: "Tree on mobile" } },
+        { file: "87-genealogie-mobile-fiche.webp", kind: "phone", alt: { fr: "Fiche d'une personne sur mobile", en: "Person profile on mobile" } }
       ]
     },
     {
