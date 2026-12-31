@@ -318,36 +318,6 @@ window.PORTFOLIO = {
       ]
     },
     {
-      id: "genealogie",
-      category: "maison",
-      accent: "#5f6b2d",
-      name: { fr: "Arbre généalogique", en: "Family Tree" },
-      description: { fr: "L'arbre de la famille, consultable et complété au fil du temps", en: "The family tree, browsable and completed over time" },
-      problem: {
-        fr: "Numériser un arbre généalogique déjà réalisé sur papier, puis le compléter grâce à l'IA.",
-        en: "Digitizing a family tree already drawn on paper, then completing it with the help of AI."
-      },
-      skills: {
-        fr: [
-          "Transformer avec l'IA un arbre papier photographié en données structurées, en signalant les lectures à vérifier",
-          "Rendre plusieurs générations lisibles : arbre navigable, fiches détaillées, recherche et carte des lieux",
-          "Faciliter la saisie de nouveaux proches et l'échange avec d'autres outils (GEDCOM, PDF)",
-          "Compléter l'arbre grâce à l'IA"
-        ],
-        en: [
-          "Used AI to turn a photographed paper tree into structured data, flagging uncertain readings for review",
-          "Made several generations readable: navigable tree, detailed profiles, search and a map of places",
-          "Made it easy to add relatives and exchange data with other tools (GEDCOM, PDF)",
-          "Completed the tree with the help of AI"
-        ]
-      },
-      images: [
-        { file: "85-genealogie-arbre.webp", kind: "wide", alt: { fr: "Arbre de la famille sur quatre générations", en: "Family tree across four generations" } },
-        { file: "86-genealogie-mobile-arbre.webp", kind: "phone", alt: { fr: "Arbre sur mobile", en: "Tree on mobile" } },
-        { file: "87-genealogie-mobile-fiche.webp", kind: "phone", alt: { fr: "Fiche d'une personne sur mobile", en: "Person profile on mobile" } }
-      ]
-    },
-    {
       id: "katas",
       category: "sports",
       accent: "#b0432a",
@@ -429,6 +399,36 @@ window.PORTFOLIO = {
         { file: "90-voyages-ou-partir.webp", kind: "wide", alt: { fr: "Où partir ? Carte du monde et classement des zones", en: "Where to go? World map and ranked zones" } },
         { file: "91-voyages-recap-voyage.webp", kind: "wide", alt: { fr: "Récap d'un voyage : circuit et étapes", en: "Trip summary: route and stops" } },
         { file: "92-voyages-mobile-mes-voyages.webp", kind: "phone", alt: { fr: "Mes voyages sur mobile", en: "My trips on mobile" } }
+      ]
+    },
+    {
+      id: "genealogie",
+      category: "loisirs",
+      accent: "#5f6b2d",
+      name: { fr: "Arbre généalogique", en: "Family Tree" },
+      description: { fr: "L'arbre de la famille, consultable et complété au fil du temps", en: "The family tree, browsable and completed over time" },
+      problem: {
+        fr: "Numériser un arbre généalogique déjà réalisé sur papier, puis le compléter grâce à l'IA.",
+        en: "Digitizing a family tree already drawn on paper, then completing it with the help of AI."
+      },
+      skills: {
+        fr: [
+          "Transformer avec l'IA un arbre papier photographié en données structurées, en signalant les lectures à vérifier",
+          "Rendre plusieurs générations lisibles : arbre navigable, fiches détaillées, recherche et carte des lieux",
+          "Faciliter la saisie de nouveaux proches et l'échange avec d'autres outils (GEDCOM, PDF)",
+          "Compléter l'arbre grâce à l'IA"
+        ],
+        en: [
+          "Used AI to turn a photographed paper tree into structured data, flagging uncertain readings for review",
+          "Made several generations readable: navigable tree, detailed profiles, search and a map of places",
+          "Made it easy to add relatives and exchange data with other tools (GEDCOM, PDF)",
+          "Completed the tree with the help of AI"
+        ]
+      },
+      images: [
+        { file: "85-genealogie-arbre.webp", kind: "wide", alt: { fr: "Arbre de la famille sur quatre générations", en: "Family tree across four generations" } },
+        { file: "86-genealogie-mobile-arbre.webp", kind: "phone", alt: { fr: "Arbre sur mobile", en: "Tree on mobile" } },
+        { file: "87-genealogie-mobile-fiche.webp", kind: "phone", alt: { fr: "Fiche d'une personne sur mobile", en: "Person profile on mobile" } }
       ]
     }
   ]
